@@ -8,6 +8,7 @@ const path = require("path");
 const palettes = {
   "flight-radar": {
     name: "Flight Radar",
+    frame: "#0c2042", // outer window chrome (title / activity / status bar)
     bg: "#0b1220", // --bg
     panel: "#121b2e", // --panel
     panel2: "#1a2740", // --panel-2
@@ -21,6 +22,7 @@ const palettes = {
   },
   "flight-radar-midnight": {
     name: "Flight Radar Midnight",
+    frame: "#0a1934",
     bg: "#060b16",
     panel: "#0b1220",
     panel2: "#121b2e",
@@ -79,12 +81,12 @@ function makeTheme(p) {
       "textCodeBlock.background": p.panel,
 
       // Window / title / activity / side bar
-      "titleBar.activeBackground": p.panel,
+      "titleBar.activeBackground": p.frame,
       "titleBar.activeForeground": p.text,
-      "titleBar.inactiveBackground": p.bg,
+      "titleBar.inactiveBackground": p.panel,
       "titleBar.inactiveForeground": p.muted,
       "titleBar.border": p.border,
-      "activityBar.background": p.panel,
+      "activityBar.background": p.frame,
       "activityBar.foreground": p.accent,
       "activityBar.inactiveForeground": a(p.muted, "99"),
       "activityBar.border": p.border,
@@ -236,12 +238,12 @@ function makeTheme(p) {
       "terminal.ansiBrightWhite": "#ffffff",
 
       // Status bar
-      "statusBar.background": p.panel,
+      "statusBar.background": p.frame,
       "statusBar.foreground": p.muted,
       "statusBar.border": p.border,
       "statusBar.debuggingBackground": syn.constant,
       "statusBar.debuggingForeground": p.bg,
-      "statusBar.noFolderBackground": p.panel,
+      "statusBar.noFolderBackground": p.frame,
       "statusBarItem.remoteBackground": p.accent,
       "statusBarItem.remoteForeground": p.bg,
       "statusBarItem.hoverBackground": a(p.accent, "26"),
