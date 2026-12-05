@@ -5,3 +5,4 @@ npm-debug.log*
 
 # 配布用に生成する ZIP などのビルド成果物
 *.zip
+*.vsix

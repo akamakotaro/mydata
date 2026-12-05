@@ -1,0 +1,47 @@
+{
+  "name": "flight-radar-theme",
+  "displayName": "Flight Radar Theme",
+  "description": "A dark navy & cyan color theme inspired by the Flight Radar web app UI.",
+  "version": "0.1.0",
+  "publisher": "akamakotaro",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "navy",
+    "cyan",
+    "radar"
+  ],
+  "galleryBanner": {
+    "color": "#0b1220",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/akamakotaro/mydata.git"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Flight Radar",
+        "uiTheme": "vs-dark",
+        "path": "./themes/flight-radar-color-theme.json"
+      },
+      {
+        "label": "Flight Radar Midnight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/flight-radar-midnight-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "package": "npm run build && npx --yes @vscode/vsce package --allow-missing-repository"
+  }
+}
